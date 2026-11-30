@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-23",
+ "fetchedAt": "2026-11-30",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -37,92 +37,6 @@
    "bosses": [
     "Landorus (Incarnate)"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "minior-showers-orionids-2026",
-   "name": "Minior Showers: Orionids 2026",
-   "type": "event",
-   "start": "2026-10-19T17:00:00.000",
-   "end": "2026-10-24T23:59:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "gbl-twilight-trails-ultra-league-master-league-mega-edition-fantasy-cup-great-league-edition",
-   "name": "Ultra League, Master League: Mega Edition, and Fantasy Cup: Great League Edition | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-10-20T20:00:00.000Z",
-   "end": "2026-10-27T20:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "mega-charizard-x-mega-charizard-y-in-mega-raids-october-2026",
-   "name": "Mega Charizard X and Mega Charizard Y in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-10-21T06:00:00.000",
-   "end": "2026-10-27T22:00:00.000",
-   "bosses": [
-    "Mega Charizard X",
-    "Mega Charizard Y"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "palkia-in-5-star-raid-battles-october-2026",
-   "name": "Palkia in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-10-21T06:00:00.000",
-   "end": "2026-10-27T22:00:00.000",
-   "bosses": [
-    "Palkia"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-go-city-safari-boston-2026-rescheduled",
-   "name": "Pokémon GO City Safari: Boston (Rescheduled)",
-   "type": "city-safari",
-   "start": "2026-10-24T10:00:00.000",
-   "end": "2026-10-25T18:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "dynamax-uxie-mesprit-azelf-max-battle-day-2026",
-   "name": "Dynamax Uxie, Mesprit, and Azelf Max Battle Day",
-   "type": "max-battles",
-   "start": "2026-10-24T14:00:00.000",
-   "end": "2026-10-24T17:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-night-out-2026-twitch-drops",
-   "name": "Twitch Drops for Pokémon Night Out 2026",
-   "type": "twitch-drops",
-   "start": "2026-10-25T02:30:00.000Z",
-   "end": "2026-10-25T06:59:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-night-out-los-angeles-2026",
-   "name": "Pokémon Night Out 2026 - Los Angeles",
-   "type": "event",
-   "start": "2026-10-25T02:30:00.000Z",
-   "end": "2026-10-25T06:59:59.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "max-mondays-2026-10-26",
-   "name": "Dynamax Sableye during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-10-26T06:00:00.000",
-   "end": "2026-10-26T21:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
@@ -164,29 +78,6 @@
     "Mega Sableye"
    ],
    "spotlight": null
-  },
-  {
-   "id": "raidhour20261028",
-   "name": "Giratina (Origin Forme) Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-10-28T18:00:00.000",
-   "end": "2026-10-28T19:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "pokemonspotlighthour2026-10-29",
-   "name": "Gastly Spotlight Hour",
-   "type": "pokemon-spotlight-hour",
-   "start": "2026-10-29T18:00:00.000",
-   "end": "2026-10-29T19:00:00.000",
-   "bosses": [],
-   "spotlight": {
-    "mons": [
-     "Gastly"
-    ],
-    "bonus": "2× Evolution XP"
-   }
   },
   {
    "id": "chandelure-super-mega-raid-day-2026",
@@ -575,6 +466,107 @@
    "spotlight": null
   },
   {
+   "id": "go-pass-december-2026",
+   "name": "GO Pass: December",
+   "type": "go-pass",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2027-01-05T10:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "season-25-daydream-destinations",
+   "name": "Daydream Destinations",
+   "type": "season",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2027-03-01T10:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "tropical-paradise-2026",
+   "name": "Tropical Paradise",
+   "type": "event",
+   "start": "2026-12-01T10:00:00.000",
+   "end": "2026-12-07T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition-split-1",
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-01T21:00:00.000Z",
+   "end": "2026-12-08T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "mega-slowbro-in-mega-raids-december-2026",
+   "name": "Mega Slowbro in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2026-12-08T22:00:00.000",
+   "bosses": [
+    "Mega Slowbro"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "regidrago-in-5-star-raid-battles-december-2026",
+   "name": "Regidrago in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2026-12-08T22:00:00.000",
+   "bosses": [
+    "Regidrago"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "shadow-dialga-in-shadow-raids-december-2026",
+   "name": "Shadow Dialga in Shadow Raids",
+   "type": "raid-battles",
+   "start": "2026-12-02T06:00:00.000",
+   "end": "2027-01-05T22:00:00.000",
+   "bosses": [
+    "Dialga"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20261202",
+   "name": "Regidrago Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-02T18:00:00.000",
+   "end": "2026-12-02T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2026-12-03",
+   "name": "Wimpod Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-03T18:00:00.000",
+   "end": "2026-12-03T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Wimpod"
+    ],
+    "bonus": "2× Transfer Candy"
+   }
+  },
+  {
+   "id": "gigantamax-inteleon-max-battle-day-2026",
+   "name": "Gigantamax Inteleon Max Battle Day",
+   "type": "max-battles",
+   "start": "2026-12-05T14:00:00.000",
+   "end": "2026-12-05T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "max-battle-day-december-2026",
    "name": "Max Battle Day",
    "type": "max-battles",
@@ -582,6 +574,85 @@
    "end": "2026-12-05T17:00:00.000",
    "bosses": [],
    "spotlight": null
+  },
+  {
+   "id": "max-mondays-2026-12-07",
+   "name": "Dynamax Deino during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-07T06:00:00.000",
+   "end": "2026-12-07T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemon-champions-celebration-event-2026",
+   "name": "Pokémon Champions Celebration Event 2026",
+   "type": "event",
+   "start": "2026-12-08T10:00:00.000",
+   "end": "2026-12-14T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-mountain-cup-great-league-edition",
+   "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-08T21:00:00.000Z",
+   "end": "2026-12-15T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "mega-gengar-in-mega-raids-december-2026",
+   "name": "Mega Gengar in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-09T06:00:00.000",
+   "end": "2026-12-15T22:00:00.000",
+   "bosses": [
+    "Mega Gengar"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "pokemon-champions-celebration-5-star-raid-battles-december-2026",
+   "name": "Pokémon Champions Celebration 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-09T06:00:00.000",
+   "end": "2026-12-15T22:00:00.000",
+   "bosses": [
+    "Latias",
+    "Latios",
+    "Heatran",
+    "Cobalion",
+    "Terrakion",
+    "Virizion",
+    "Regieleki",
+    "Regidrago"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20261209",
+   "name": "Unannounced Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-09T18:00:00.000",
+   "end": "2026-12-09T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2026-12-10",
+   "name": "Starly Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-10T18:00:00.000",
+   "end": "2026-12-10T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Starly"
+    ],
+    "bonus": "2× Catch Stardust"
+   }
   },
   {
    "id": "minior-showers-geminids-2026",
@@ -602,6 +673,78 @@
    "spotlight": null
   },
   {
+   "id": "max-mondays-2026-12-14",
+   "name": "Dynamax Eevee during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-14T06:00:00.000",
+   "end": "2026-12-14T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "choose-your-path-daydream-destinations-2026-12-15",
+   "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+   "type": "choose-your-path",
+   "start": "2026-12-15T10:00:00.000",
+   "end": "2026-12-21T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-ultra-league-mega-edition-holiday-cup-great-league-edition",
+   "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-15T21:00:00.000Z",
+   "end": "2026-12-22T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "ho-oh-in-5-star-raid-battles-december-2026",
+   "name": "Ho-Oh in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-16T06:00:00.000",
+   "end": "2026-12-22T22:00:00.000",
+   "bosses": [
+    "Ho-Oh"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "mega-skarmory-in-mega-raids-december-2026",
+   "name": "Mega Skarmory in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-16T06:00:00.000",
+   "end": "2026-12-22T22:00:00.000",
+   "bosses": [
+    "Mega Skarmory"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20261216",
+   "name": "Ho-Oh Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-16T18:00:00.000",
+   "end": "2026-12-16T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2026-12-17",
+   "name": "Bergmite Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-17T18:00:00.000",
+   "end": "2026-12-17T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Bergmite"
+    ],
+    "bonus": "2× Evolution XP"
+   }
+  },
+  {
    "id": "raid-day-december-2026",
    "name": "Raid Day",
    "type": "raid-day",
@@ -609,6 +752,78 @@
    "end": "2026-12-19T17:00:00.000",
    "bosses": [],
    "spotlight": null
+  },
+  {
+   "id": "max-mondays-2026-12-21",
+   "name": "Dynamax Alolan Sandshrew during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-21T06:00:00.000",
+   "end": "2026-12-21T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "winter-holiday-2026",
+   "name": "Winter Holiday 2026",
+   "type": "event",
+   "start": "2026-12-22T10:00:00.000",
+   "end": "2026-12-28T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-master-league-mega-edition-holiday-cup-great-league-edition",
+   "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-22T21:00:00.000Z",
+   "end": "2026-12-29T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "lugia-in-5-star-raid-battles-december-2026",
+   "name": "Lugia in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-23T06:00:00.000",
+   "end": "2026-12-29T22:00:00.000",
+   "bosses": [
+    "Lugia"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "mega-glalie-in-mega-raids-december-2026",
+   "name": "Mega Glalie in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-23T06:00:00.000",
+   "end": "2026-12-29T22:00:00.000",
+   "bosses": [
+    "Mega Glalie"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20261223",
+   "name": "Lugia Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-23T18:00:00.000",
+   "end": "2026-12-23T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2026-12-24",
+   "name": "Delibird Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-24T18:00:00.000",
+   "end": "2026-12-24T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Delibird"
+    ],
+    "bonus": "2× Catch XP"
+   }
   },
   {
    "id": "hatch-day-december-2026",
@@ -620,11 +835,95 @@
    "spotlight": null
   },
   {
+   "id": "max-mondays-2026-12-28",
+   "name": "Dynamax Magikarp during Max Monday",
+   "type": "max-mondays",
+   "start": "2026-12-28T06:00:00.000",
+   "end": "2026-12-28T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "new-years-2027",
+   "name": "New Year's 2027",
+   "type": "event",
+   "start": "2026-12-29T10:00:00.000",
+   "end": "2027-01-04T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition-split-2",
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2026-12-29T21:00:00.000Z",
+   "end": "2027-01-05T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "mega-falinks-in-mega-raids-december-2026",
+   "name": "Mega Falinks in Mega Raids",
+   "type": "raid-battles",
+   "start": "2026-12-30T06:00:00.000",
+   "end": "2027-01-05T22:00:00.000",
+   "bosses": [
+    "Mega Falinks"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+   "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2026-12-30T06:00:00.000",
+   "end": "2027-01-05T22:00:00.000",
+   "bosses": [
+    "Tornadus (Therian)",
+    "Thundurus (Therian)",
+    "Landorus (Therian)"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20261230",
+   "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+   "type": "raid-hour",
+   "start": "2026-12-30T18:00:00.000",
+   "end": "2026-12-30T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2026-12-31",
+   "name": "Plusle and Minun Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2026-12-31T18:00:00.000",
+   "end": "2026-12-31T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Plusle",
+     "Minun"
+    ],
+    "bonus": "2× Catch Candy"
+   }
+  },
+  {
    "id": "january-communitydayclassic2027",
    "name": "January Community Day Classic",
    "type": "community-day",
    "start": "2027-01-02T14:00:00.000",
    "end": "2027-01-02T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-fighting-cup-great-league-edition",
+   "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-01-05T21:00:00.000Z",
+   "end": "2027-01-12T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -638,11 +937,38 @@
    "spotlight": null
   },
   {
+   "id": "choose-your-path-daydream-destinations-2027-01-12",
+   "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+   "type": "choose-your-path",
+   "start": "2027-01-12T10:00:00.000",
+   "end": "2027-01-18T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-ultra-league-mega-edition-jungle-cup-great-league-edition",
+   "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-01-12T21:00:00.000Z",
+   "end": "2027-01-19T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "january-communityday2027",
    "name": "January Community Day",
    "type": "community-day",
    "start": "2027-01-16T14:00:00.000",
    "end": "2027-01-16T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-master-league-mega-edition-master-league",
+   "name": "Master League: Mega Edition and Master League | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-01-19T21:00:00.000Z",
+   "end": "2027-01-26T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -656,11 +982,38 @@
    "spotlight": null
   },
   {
+   "id": "choose-your-path-daydream-destinations-2027-01-26",
+   "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+   "type": "choose-your-path",
+   "start": "2027-01-26T10:00:00.000",
+   "end": "2027-02-01T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition-split-3",
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-01-26T21:00:00.000Z",
+   "end": "2027-02-02T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "super-mega-raid-day-january-30-2027",
    "name": "Super Mega Raid Day",
    "type": "raid-day",
    "start": "2027-01-30T14:00:00.000",
    "end": "2027-01-30T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-master-league",
+   "name": "Great League: Mega Edition and Master League | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-02-02T21:00:00.000Z",
+   "end": "2027-02-09T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -674,11 +1027,38 @@
    "spotlight": null
   },
   {
+   "id": "gbl-daydream-destinations-ultra-league-mega-edition-love-cup-great-league-edition-2027-go-euic-cup",
+   "name": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-02-09T21:00:00.000Z",
+   "end": "2027-02-16T21:00:00.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "raid-day-february-2027",
    "name": "Raid Day",
    "type": "raid-day",
    "start": "2027-02-13T14:00:00.000",
    "end": "2027-02-13T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "choose-your-path-daydream-destinations-2027-02-16",
+   "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+   "type": "choose-your-path",
+   "start": "2027-02-16T10:00:00.000",
+   "end": "2027-02-21T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-master-league-mega-edition-mega-catch-cup-great-league-edition-2027-go-euic-cup",
+   "name": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-02-16T21:00:00.000Z",
+   "end": "2027-02-23T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -697,6 +1077,15 @@
    "type": "pokemon-go-tour",
    "start": "2027-02-19T08:00:00.000Z",
    "end": "2027-02-22T07:59:59.000Z",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gbl-daydream-destinations-great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition-mega-catch-cup",
+   "name": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+   "type": "go-battle-league",
+   "start": "2027-02-23T21:00:00.000Z",
+   "end": "2027-03-02T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
