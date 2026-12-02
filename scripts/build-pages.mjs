@@ -271,11 +271,104 @@ function topCardsBox(s) {
   return `<section class="box">
     <h2>Most valuable ${esc(s.name)} cards</h2>
     <p class="note">TCGplayer market prices in US dollars${priceChanged ? `, as last updated by our price source on ${fmtDate(priceChanged)}` : ''}. Market estimates, not offers to sell.</p>
-    <ol class="top-cards">${top.map(({ c, id, price, pct }) => `<li><a href="/tcg?set=${encodeURIComponent(siteSet(s))}&amp;card=${encodeURIComponent(id)}">${c[6] ? `<img src="${esc(c[6])}" alt="" loading="lazy" decoding="async" width="61" height="85">` : '<span class="noimg"></span>'}<span class="tc-name">${esc(c[1])}<small>#${esc(c[0])}${c[2] ? ' · ' + esc(c[2]) : ''}</small></span></a><span class="tc-price">${usd(price)}${trend(pct)}</span><a class="tc-buy" href="${esc(tcgUrl(pids[id], c[1] + ' ' + s.name))}" target="_blank" rel="sponsored noopener" aria-label="Buy ${esc(c[1])} on TCGplayer">Buy</a></li>`).join('')}</ol>
+    <ol class="top-cards">${top.map(({ c, id, price, pct }) => `<li><a href="${cardHref(id) || `/tcg?set=${encodeURIComponent(siteSet(s))}&amp;card=${encodeURIComponent(id)}`}">${c[6] ? `<img src="${esc(c[6])}" alt="" loading="lazy" decoding="async" width="61" height="85">` : '<span class="noimg"></span>'}<span class="tc-name">${esc(c[1])}<small>#${esc(c[0])}${c[2] ? ' · ' + esc(c[2]) : ''}</small></span></a><span class="tc-price">${usd(price)}${trend(pct)}</span><a class="tc-buy" href="${esc(tcgUrl(pids[id], c[1] + ' ' + s.name))}" target="_blank" rel="sponsored noopener" aria-label="Buy ${esc(c[1])} on TCGplayer">Buy</a></li>`).join('')}</ol>
     <p class="note shop">Shop ${esc(s.name)}: <a href="${esc(tcgUrl(null, s.name))}" target="_blank" rel="sponsored noopener">TCGplayer</a> · <a href="${esc(ebayUrl(s.name + ' pokemon card'))}" target="_blank" rel="sponsored noopener">eBay</a>. Shop links are affiliate links: Trainer Desk may earn a small commission if you buy through them, at no extra cost to you.</p>
   </section>
 `;
 }
+// ---- Card pages (card/<slug>.html): one page per valuable English card, so searches like "Charizard ex 199 price" can
+// find the site. Cards with a current saved price (last 8 days) of CARD_MIN or more, most valuable first, up to
+// CARD_MAX. Facts and the hotlinked picture only (never card text), today's TCGplayer price, its weekly/monthly change and
+// a price chart drawn here as SVG. Rebuilt with the prices every day (prices.yml), so --check stays deterministic.
+const CARD_MIN = 25, CARD_MAX = 2500;
+const tcgCredit = 'Card data from the community <a href="https://pokemontcg.io">Pokémon TCG API</a> and <a href="https://tcgdex.dev">TCGdex</a>; card pictures are linked from their image servers and belong to their respective owners. Prices are TCGplayer market prices saved daily by Trainer Desk.';
+const tcgIdMap = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'data/tcg-id-map.json'), 'utf8')); } catch (e) { return { sets: {} }; } })();
+const cardPages = new Map(); // site card id -> {s, c, slug, pts}
+{
+  const fresh = priceDay ? dayShift(priceDay, -8) : '', rows = [];
+  for (const st of tcg) for (const c of st.cards) {
+    const id = siteCard(st, c), pts = (priceHist[id] || []).filter(p => !priceSince || p[0] >= priceSince);
+    if (!pts.length) continue; const last = pts[pts.length - 1];
+    if (last[0] >= fresh && last[1] >= CARD_MIN) rows.push({ s: st, c, id, pts, price: last[1] });
+  }
+  rows.sort((a, b) => b.price - a.price || a.id.localeCompare(b.id));
+  const seen = new Set();
+  for (const r of rows.slice(0, CARD_MAX)) {
+    if (cardPages.has(r.id)) continue;
+    let slug = slugify(`${r.c[1]} ${setSlug.get(r.s.id)} ${r.c[0]}`) || slugify(r.id);
+    if (seen.has(slug)) slug = slugify(r.id); seen.add(slug);
+    cardPages.set(r.id, { ...r, slug });
+  }
+}
+const cardHref = id => cardPages.has(id) ? `/card/${cardPages.get(id).slug}` : null;
+// a bigger copy of the card picture where the source has one (hotlinked)
+const bigPic = u => !u ? '' : /images\.pokemontcg\.io\/.+\.png$/.test(u) && !/_hires\.png$/.test(u) ? u.replace(/\.png$/, '_hires.png')
+  : /images\.scrydex\.com\/.+\/small$/.test(u) ? u.replace(/\/small$/, '/large') : /assets\.tcgdex\.net\/.+\/low\.webp$/.test(u) ? u.replace(/\/low\.webp$/, '/high.webp') : u;
+function priceSvg(pts) {
+  if (pts.length < 2) return '';
+  const W = 640, H = 200, P = 8, vals = pts.map(p => p[1]), lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+  const t0 = Date.parse(pts[0][0]), t1 = Date.parse(pts[pts.length - 1][0]) || t0 + 1, tx = t => P + (Date.parse(t) - t0) / ((t1 - t0) || 1) * (W - 2 * P);
+  const ty = v => P + (1 - (v - lo) / span) * (H - 2 * P), d = pts.map((p, i) => `${i ? 'L' : 'M'}${tx(p[0]).toFixed(1)} ${ty(p[1]).toFixed(1)}`).join(' ');
+  return `<figure class="pchart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price from ${usd(pts[0][1])} on ${fmtDate(pts[0][0])} to ${usd(vals[vals.length - 1])} on ${fmtDate(pts[pts.length - 1][0])}" preserveAspectRatio="none"><path d="${d} L${tx(pts[pts.length - 1][0]).toFixed(1)} ${H} L${P} ${H} Z" class="area"/><path d="${d}" class="line"/></svg>
+    <figcaption><span>${esc(fmtDate(pts[0][0]))}</span><span>high ${usd(hi)} · low ${usd(lo)}</span><span>${esc(fmtDate(pts[pts.length - 1][0]))}</span></figcaption></figure>`;
+}
+function cardPage(id) {
+  const { s, c, slug, pts } = cardPages.get(id), [num, name, rarity, supertype, types, , pic, artist, hp] = c;
+  const url = `${SITE}/card/${slug}`, setUrl = `/tcg/${setSlug.get(s.id)}`, last = pts[pts.length - 1];
+  const change = days => { const from = dayShift(last[0], -days), start = pts.find(p => p[0] >= from); if (!start || start[0] === last[0] || (Date.parse(last[0]) - Date.parse(start[0])) / 864e5 < days * 0.6) return null; return (last[1] - start[1]) / start[1] * 100; };
+  const pctTxt = v => v == null ? '' : `${v >= 0 ? '▲' : '▼'} ${Math.abs(v) >= 10 ? Math.round(Math.abs(v)) : Math.abs(v).toFixed(1)}%`;
+  const wk = change(7), mo = change(30), pids = tcgpIdsFor(siteSet(s));
+  const m = tcgIdMap.sets && tcgIdMap.sets[s.id], local = s.src === 'tcgdex' ? num : (m && m.cards && m.cards[num] ? m.cards[num].slice(m.cards[num].lastIndexOf('-') + 1) : '');
+  const alt = m && m.img && local ? `${m.img}${local}/high.webp` : '';
+  const img = bigPic(pic) || alt;
+  const facts = [['Set', `<a href="${setUrl}">${esc(s.name)}</a>`], ['Number', `#${esc(num)}${s.printedTotal ? ' of ' + s.printedTotal : ''}`], ['Rarity', esc(rarity || '')],
+    ['Card type', esc([supertype, (types || '').split('/').join(' / ')].filter(Boolean).join(' · '))], ['HP', esc(hp || '')], ['Illustrator', esc(artist || '')],
+    ['Released', s.releaseDate ? esc(fmtDate(s.releaseDate)) : '']].filter(f => f[1]);
+  const others = topCards(s, priceHist, priceDay, 9).filter(r => r.id !== id).slice(0, 8);
+  const title0 = `${name} #${num} ${s.name} Price & Value | Trainer Desk`;
+  const title = title0.length <= 70 ? title0 : `${name} #${num} (${s.name}) Price`;
+  const desc = `${name} (${s.name} #${num}${rarity ? ', ' + rarity : ''}) is worth about ${usd(last[1])} on TCGplayer as of ${fmtDate(last[0])}${wk != null ? `, ${pctTxt(wk)} this week` : ''}. Price history chart, card details and where to buy.`.slice(0, 165);
+  const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Trainer Desk', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'TCG sets', item: SITE + '/tcg/sets' },
+    { '@type': 'ListItem', position: 3, name: s.name, item: SITE + setUrl }, { '@type': 'ListItem', position: 4, name: `${name} #${num}`, item: url }] };
+  const q = `${name} ${s.name} ${num}`;
+  return doc({ title, desc, url, ld, img: ROUTES.tcg.img, current: 'tcg', credit: tcgCredit, ogType: 'article', body: `<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tcg/sets">TCG sets</a> › <a href="${setUrl}">${esc(s.name)}</a> › <span>${esc(name)} #${esc(num)}</span></nav>
+  <section class="box card-hero">
+    ${img ? `<img class="card-pic" src="${esc(img)}"${alt && alt !== img ? ` onerror="if(this.src!=='${esc(alt)}')this.src='${esc(alt)}'"` : ''} alt="${esc(name)} (${esc(s.name)} #${esc(num)})" width="300" height="418" decoding="async">` : '<div class="card-pic noimg" aria-hidden="true"></div>'}
+    <div class="card-info">
+      <h1>${esc(name)} <small>#${esc(num)}</small></h1>
+      <p class="num">${esc(s.name)}${rarity ? ' · ' + esc(rarity) : ''}</p>
+      <div class="card-price"><b>${usd(last[1])}</b><span>TCGplayer market price · ${esc(fmtDate(last[0]))}</span>
+        ${wk != null || mo != null ? `<span class="chg">${wk != null ? `<i class="${wk >= 0 ? 'up' : 'down'}">${pctTxt(wk)}</i> this week` : ''}${wk != null && mo != null ? ' · ' : ''}${mo != null ? `<i class="${mo >= 0 ? 'up' : 'down'}">${pctTxt(mo)}</i> in 30 days` : ''}</span>` : ''}</div>
+      <div class="cta"><a class="btn" href="${esc(tcgUrl(pids[id], q))}" target="_blank" rel="sponsored noopener">BUY ON TCGPLAYER</a> <a class="btn" href="${esc(ebayUrl(q))}" target="_blank" rel="sponsored noopener">FIND ON EBAY</a></div>
+      <p class="note">Shop links are affiliate links: Trainer Desk may earn a small commission if you buy through them, at no extra cost to you.</p>
+    </div>
+  </section>
+  <section class="box"><h2>Price history</h2>${priceSvg(pts) || '<p>The chart appears once we have saved two or more days of prices.</p>'}
+    <p class="note">TCGplayer market prices in US dollars, saved daily by Trainer Desk${priceSince ? ` since ${esc(fmtDate(priceSince))}` : ''}. Market estimates, not offers to sell. <a href="/tcg?set=${encodeURIComponent(siteSet(s))}&amp;card=${encodeURIComponent(id)}">Open in the card browser</a> to add it to your watchlist or binder.</p></section>
+  <section class="box"><h2>Card details</h2><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></section>
+  ${others.length ? `<section class="box"><h2>More valuable ${esc(s.name)} cards</h2><ol class="top-cards">${others.map(r => { const h = cardHref(r.id) || `/tcg?set=${encodeURIComponent(siteSet(s))}&amp;card=${encodeURIComponent(r.id)}`;
+    return `<li><a href="${h}">${r.c[6] ? `<img src="${esc(r.c[6])}" alt="" loading="lazy" decoding="async" width="61" height="85">` : '<span class="noimg"></span>'}<span class="tc-name">${esc(r.c[1])}<small>#${esc(r.c[0])}${r.c[2] ? ' · ' + esc(r.c[2]) : ''}</small></span></a><span class="tc-price">${usd(r.price)}</span></li>`; }).join('')}</ol>
+    <p class="note">See every card in <a href="${setUrl}">${esc(s.name)}</a> or the <a href="/tcg/most-valuable-cards">most valuable cards overall</a>.</p></section>` : ''}
+</main>` });
+}
+function mostValuablePage() {
+  const top = [...cardPages.values()].slice(0, 100), url = `${SITE}/tcg/most-valuable-cards`;
+  const ld = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Trainer Desk', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'TCG sets', item: SITE + '/tcg/sets' },
+    { '@type': 'ListItem', position: 3, name: 'Most valuable cards', item: url }] };
+  return doc({ title: 'Most Valuable Pokémon Cards Right Now (Prices) | Trainer Desk',
+    desc: `The 100 most valuable English Pokémon TCG cards by today's TCGplayer market price${top.length ? `, led by ${top[0].c[1]} (${top[0].s.name}) at ${usd(top[0].price)}` : ''}. Updated daily.`.slice(0, 165),
+    url, ld, img: ROUTES.tcg.img, current: 'tcg', credit: tcgCredit, body: `<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tcg/sets">TCG sets</a> › <span>Most valuable cards</span></nav>
+  <h1 class="page-h1">Most valuable Pokémon cards right now</h1>
+  <p class="intro">The 100 most valuable English cards by TCGplayer market price${priceDay ? `, as of ${esc(fmtDate(priceDay))}` : ''}. Updated every day. Tap a card for its price history.</p>
+  <section class="box"><ol class="top-cards">${top.map(r => `<li><a href="/card/${r.slug}">${r.c[6] ? `<img src="${esc(r.c[6])}" alt="" loading="lazy" decoding="async" width="61" height="85">` : '<span class="noimg"></span>'}<span class="tc-name">${esc(r.c[1])}<small>${esc(r.s.name)} #${esc(r.c[0])}</small></span></a><span class="tc-price">${usd(r.price)}</span></li>`).join('')}</ol>
+  <p class="note">Market estimates, not offers to sell.</p></section>
+</main>` });
+}
+
 function setPage(s, i) {
   const url = `${SITE}/tcg/${setSlug.get(s.id)}`;
   const n = s.cards.length, secret = Math.max(0, (s.total || n) - (s.printedTotal || 0));
@@ -302,7 +395,7 @@ function setPage(s, i) {
     const name = c[5] && dexSlug.has(c[5]) && c[3] === 'Pokémon' ? `<a href="/pokedex/${dexSlug.get(c[5])}">${esc(c[1])}</a>` : esc(c[1]);
     return `<li>${c[6] ? `<img src="${esc(c[6])}" alt="${esc(c[1])} #${esc(c[0])}" loading="lazy" decoding="async" width="245" height="342">` : '<span class="noimg"></span>'}<span class="cn">#${esc(c[0])}</span> ${name}${c[2] ? `<small>${esc(c[2])}</small>` : ''}</li>`;
   };
-  return doc({ title, desc, url, ld, img: ROUTES.tcg.img, current: 'tcg', body: `<main class="wrap">
+  return doc({ title, desc, url, ld, img: ROUTES.tcg.img, current: 'tcg', credit: tcgCredit, body: `<main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tcg/sets">Pokémon TCG sets</a> › <span>${esc(s.name)}</span></nav>
   <section class="hero box">
     ${s.logo ? `<img class="logo-img" src="${esc(s.logo)}" alt="${esc(s.name)} logo" width="240" height="90">` : ''}
@@ -354,7 +447,7 @@ function setsIndex() {
     { '@type': 'ListItem', position: 2, name: 'Pokémon TCG sets', item: url }] };
   return doc({ title: 'All Pokémon TCG Sets: Release Dates & Card Lists | Trainer Desk',
     desc: `Every English Pokémon TCG set from Base Set to ${tcg[tcg.length - 1].name}: ${tcg.length} sets with release dates, card counts and full card checklists.`,
-    url, ld, img: ROUTES.tcg.img, current: 'tcg', body: `<main class="wrap">
+    url, ld, img: ROUTES.tcg.img, current: 'tcg', credit: tcgCredit, body: `<main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Pokémon TCG sets</span></nav>
   <h1 class="page-h1">All Pokémon TCG sets</h1>
   <p class="intro">${tcg.length} English Pokémon TCG sets, newest first, grouped by series. Each set page has the full card list with rarities and images; open the <a href="/tcg">TCG browser</a> for live market prices and your binder.</p>
@@ -487,7 +580,7 @@ function weekPage() {
 }
 
 function sitemap() {
-  const urls = [...Object.values(ROUTES).map(r => [r.path, r.path === '/' ? '1.0' : '0.8', 'daily']), ...dex.map(p => ['/pokedex/' + p.slug, '0.6', 'monthly']), ['/tcg/sets', '0.7', 'weekly'], ...[...tcg].reverse().map(t => ['/tcg/' + setSlug.get(t.id), '0.6', 'weekly']), ['/go/events', '0.7', 'daily'], ['/week', '0.7', 'daily'], ...pagedEvents.map(e => ['/go/' + e.id, '0.6', 'daily'])];
+  const urls = [...Object.values(ROUTES).map(r => [r.path, r.path === '/' ? '1.0' : '0.8', 'daily']), ...dex.map(p => ['/pokedex/' + p.slug, '0.6', 'monthly']), ['/tcg/sets', '0.7', 'weekly'], ['/tcg/most-valuable-cards', '0.7', 'daily'], ...[...cardPages.values()].map(r => ['/card/' + r.slug, '0.5', 'daily']), ...[...tcg].reverse().map(t => ['/tcg/' + setSlug.get(t.id), '0.6', 'weekly']), ['/go/events', '0.7', 'daily'], ['/week', '0.7', 'daily'], ...pagedEvents.map(e => ['/go/' + e.id, '0.6', 'daily'])];
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     urls.map(([u, pr, f]) => `  <url><loc>${SITE}${u}</loc><changefreq>${f}</changefreq><priority>${pr}</priority></url>\n`).join('') + '</urlset>\n';
 }
@@ -496,6 +589,8 @@ const check = process.argv.includes('--check');
 const files = new Map(dex.map(p => [path.join('pokedex', p.slug + '.html'), page(p)]));
 tcg.forEach((t, i) => files.set(path.join('tcg', setSlug.get(t.id) + '.html'), setPage(t, i)));
 files.set(path.join('tcg', 'sets.html'), setsIndex());
+for (const id of cardPages.keys()) files.set(path.join('card', cardPages.get(id).slug + '.html'), cardPage(id));
+files.set(path.join('tcg', 'most-valuable-cards.html'), mostValuablePage());
 for (const e of pagedEvents) files.set(path.join('go', e.id + '.html'), eventPage(e));
 files.set(path.join('go', 'events.html'), eventsIndex());
 files.set('week.html', weekPage());
@@ -540,15 +635,15 @@ if (tcgJa.length) {
   }
 }
 const stale = [];
-if (!check) for (const d of ['pokedex', 'tcg', 'go', 'tcgdata']) fs.mkdirSync(path.join(root, d), { recursive: true });
+if (!check) for (const d of ['pokedex', 'tcg', 'go', 'tcgdata', 'card']) fs.mkdirSync(path.join(root, d), { recursive: true });
 for (const [rel, html] of files) {
   const f = path.join(root, rel);
   if (check) { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== html) stale.push(rel); }
   else fs.writeFileSync(f, html);
 }
-if (!check) for (const d of ['pokedex', 'tcg', 'go', 'tcgdata']) for (const n of fs.readdirSync(path.join(root, d))) if (!files.has(path.join(d, n))) fs.unlinkSync(path.join(root, d, n));
+if (!check) for (const d of ['pokedex', 'tcg', 'go', 'tcgdata', 'card']) for (const n of fs.readdirSync(path.join(root, d))) if (!files.has(path.join(d, n))) fs.unlinkSync(path.join(root, d, n));
 if (check) {
-  const extra = ['pokedex', 'tcg', 'go', 'tcgdata'].flatMap(d => fs.existsSync(path.join(root, d)) ? fs.readdirSync(path.join(root, d)).filter(n => !files.has(path.join(d, n))) : []);
+  const extra = ['pokedex', 'tcg', 'go', 'tcgdata', 'card'].flatMap(d => fs.existsSync(path.join(root, d)) ? fs.readdirSync(path.join(root, d)).filter(n => !files.has(path.join(d, n))) : []);
   if (stale.length || extra.length) { console.error(`Static pages out of date (${stale.length} changed, ${extra.length} extra) — run: npm run static-pages`); process.exit(1); }
   console.log(`static pages up to date (${dex.length} Pokémon, ${tcg.length} sets, ${pagedEvents.length} event guides)`);
 } else console.log(`wrote ${dex.length} Pokémon pages, ${tcg.length} set pages, the set index, ${pagedEvents.length} event guides + index and sitemap.xml`);

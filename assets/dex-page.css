@@ -105,3 +105,18 @@ footer a{ color:var(--gold); }
 .ev-ended{ font-weight:700; color:#A93226; }
 @media (prefers-color-scheme: dark){ .ev-ended{ color:#FF8F86; } }
 .box ul li{ margin:4px 0; }
+/* card pages (card/*.html) */
+.card-hero{ display:flex; flex-direction:column; align-items:center; gap:16px; }
+.card-pic{ width:100%; max-width:300px; height:auto; aspect-ratio:300/418; border-radius:14px; box-shadow:0 6px 18px rgba(0,0,0,.3); background:var(--parchment-2); }
+.card-info{ width:100%; }
+.card-info h1{ margin:0; font-size:28px; line-height:1.2; } .card-info h1 small{ font-size:18px; color:var(--ink-soft); }
+.card-price{ display:flex; flex-direction:column; gap:2px; margin:10px 0 12px; }
+.card-price b{ font-size:40px; line-height:1.1; color:var(--forest-dark); } .card-price span{ font-size:14px; color:var(--ink-soft); }
+.card-price i{ font-style:normal; font-weight:700; } .card-price .up{ color:#1E7A46; } .card-price .down{ color:#B3261E; }
+.card-info .cta{ display:flex; flex-wrap:wrap; gap:8px; }
+.pchart{ margin:0; } .pchart svg{ display:block; width:100%; height:200px; }
+.pchart .line{ fill:none; stroke:var(--gold-dark); stroke-width:3; vector-effect:non-scaling-stroke; stroke-linejoin:round; } .pchart .area{ fill:rgba(216,154,31,.15); stroke:none; }
+.pchart figcaption{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; font-size:13px; color:var(--ink-soft); }
+dl.facts{ display:grid; grid-template-columns:max-content 1fr; gap:6px 16px; margin:0; } dl.facts dt{ font-weight:700; } dl.facts dd{ margin:0; }
+@media (min-width:640px){ .card-hero{ flex-direction:row; align-items:flex-start; } .card-pic{ width:300px; flex:0 0 300px; } }
+@media (prefers-color-scheme: dark){ .card-price b{ color:var(--gold); } .card-price .up{ color:#7BE0A4; } .card-price .down{ color:#FF8F86; } .pchart .line{ stroke:var(--gold); } }
