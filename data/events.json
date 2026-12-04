@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-03",
+ "fetchedAt": "2026-12-04",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -17,46 +17,6 @@
    "start": "2026-09-25T10:00:00.000",
    "end": "2027-01-15T20:00:00.000",
    "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "go-pass-october-2026",
-   "name": "GO Pass: October",
-   "type": "go-pass",
-   "start": "2026-10-06T10:00:00.000",
-   "end": "2026-11-03T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "shadow-landorus-incarnate-forme-in-shadow-raids-october-2026",
-   "name": "Shadow Landorus (Incarnate Forme) in Shadow Raids",
-   "type": "raid-battles",
-   "start": "2026-10-07T06:00:00.000",
-   "end": "2026-11-03T22:00:00.000",
-   "bosses": [
-    "Landorus (Incarnate)"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "gbl-twilight-trails-master-league-mega-halloween-cup-great-league-edition",
-   "name": "Master League and Mega Halloween Cup: Great League Edition | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-10-27T21:00:00.000Z",
-   "end": "2026-11-03T21:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "giratina-origin-forme-in-5-star-raid-battles-october-2026",
-   "name": "Giratina (Origin Forme) in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-10-28T06:00:00.000",
-   "end": "2026-11-03T22:00:00.000",
-   "bosses": [
-    "Giratina (Origin)"
-   ],
    "spotlight": null
   },
   {
@@ -806,6 +766,15 @@
     ],
     "bonus": "2× Catch XP"
    }
+  },
+  {
+   "id": "chingling-hatch-day-2026",
+   "name": "Chingling Hatch Day",
+   "type": "event",
+   "start": "2026-12-26T11:00:00.000",
+   "end": "2026-12-26T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
   },
   {
    "id": "hatch-day-december-2026",
