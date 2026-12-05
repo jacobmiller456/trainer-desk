@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04",
+ "fetchedAt": "2026-12-05",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -77,15 +77,6 @@
    "bosses": [
     "Tornadus (Incarnate)"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "raidhour20261104",
-   "name": "Giratina (Altered Forme) Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-11-04T18:00:00.000",
-   "end": "2026-11-04T19:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
