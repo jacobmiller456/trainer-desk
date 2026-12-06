@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05",
+ "fetchedAt": "2026-12-06",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -28,15 +28,6 @@
    "bosses": [
     "Mega Sableye"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "halloween-2026-part-2",
-   "name": "Pokémon GO Halloween 2026 Part II",
-   "type": "event",
-   "start": "2026-11-01T10:00:00.000",
-   "end": "2026-11-05T20:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
@@ -78,20 +69,6 @@
     "Tornadus (Incarnate)"
    ],
    "spotlight": null
-  },
-  {
-   "id": "pokemonspotlighthour2026-11-05",
-   "name": "Teddiursa wearing a witch hat Spotlight Hour",
-   "type": "pokemon-spotlight-hour",
-   "start": "2026-11-05T18:00:00.000",
-   "end": "2026-11-05T19:00:00.000",
-   "bosses": [],
-   "spotlight": {
-    "mons": [
-     "Teddiursa wearing a witch hat"
-    ],
-    "bonus": "2× Evolution XP"
-   }
   },
   {
    "id": "pokemon-go-wild-area-2026-sendai-japan",
