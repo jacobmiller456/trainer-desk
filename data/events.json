@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08",
+ "fetchedAt": "2026-12-10",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -17,17 +17,6 @@
    "start": "2026-09-25T10:00:00.000",
    "end": "2027-01-15T20:00:00.000",
    "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "mega-sableye-in-mega-raids-october-2026",
-   "name": "Mega Sableye in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-10-28T06:00:00.000",
-   "end": "2026-11-08T22:00:00.000",
-   "bosses": [
-    "Mega Sableye"
-   ],
    "spotlight": null
   },
   {
@@ -49,51 +38,11 @@
    "spotlight": null
   },
   {
-   "id": "giratina-altered-forme-in-5-star-raid-battles-november-2026",
-   "name": "Giratina (Altered Forme) in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-04T06:00:00.000",
-   "end": "2026-11-08T22:00:00.000",
-   "bosses": [
-    "Giratina (Altered)"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-4-2026",
-   "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-   "type": "raid-battles",
-   "start": "2026-11-04T06:00:00.000",
-   "end": "2026-11-08T22:00:00.000",
-   "bosses": [
-    "Tornadus (Incarnate)"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-go-wild-area-2026-sendai-japan",
-   "name": "Pokémon GO Wild Area 2026: Sendai • Tohoku",
-   "type": "wild-area",
-   "start": "2026-11-06T01:00:00.000Z",
-   "end": "2026-11-08T09:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
    "id": "go-wild-area-gigantamax-machamp-power-up-timed-research",
    "name": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
    "type": "timed-research",
    "start": "2026-11-06T10:00:00.000",
    "end": "2026-11-15T23:59:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-go-wild-area-2026-mexico-city",
-   "name": "Pokémon GO Wild Area 2026: Mexico City",
-   "type": "wild-area",
-   "start": "2026-11-06T16:00:00.000Z",
-   "end": "2026-11-09T00:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
