@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10",
+ "fetchedAt": "2026-12-11",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -25,15 +25,6 @@
    "type": "go-pass",
    "start": "2026-11-03T10:00:00.000",
    "end": "2026-12-01T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "gbl-twilight-trails-great-league-mega-edition-ultra-league-mega-edition-master-league-mega-edition-split-3",
-   "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-03T21:00:00.000Z",
-   "end": "2026-11-10T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -65,15 +56,6 @@
     "Zacian (Crowned Sword)",
     "Zamazenta (Crowned Shield)"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-night-out-london-2026",
-   "name": "Pokémon Night Out 2026 - London",
-   "type": "event",
-   "start": "2026-11-10T18:00:00.000Z",
-   "end": "2026-11-10T22:30:00.000Z",
-   "bosses": [],
    "spotlight": null
   },
   {
