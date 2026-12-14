@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13",
+ "fetchedAt": "2026-12-14",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -35,27 +35,6 @@
    "start": "2026-11-06T10:00:00.000",
    "end": "2026-11-15T23:59:00.000",
    "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "into-the-wild-2026",
-   "name": "Into the Wild 2026",
-   "type": "event",
-   "start": "2026-11-09T10:00:00.000",
-   "end": "2026-11-13T20:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026",
-   "name": "Zacian (Crowned Sword) and Zamazenta (Crowned Shield) in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-09T10:00:00.000",
-   "end": "2026-11-13T20:00:00.000",
-   "bosses": [
-    "Zacian (Crowned Sword)",
-    "Zamazenta (Crowned Shield)"
-   ],
    "spotlight": null
   },
   {
