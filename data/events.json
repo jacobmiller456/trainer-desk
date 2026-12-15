@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-14",
+ "fetchedAt": "2026-12-15",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -740,7 +740,7 @@
   },
   {
    "id": "january-communitydayclassic2027",
-   "name": "January Community Day Classic",
+   "name": "Treecko Community Day Classic",
    "type": "community-day",
    "start": "2027-01-02T14:00:00.000",
    "end": "2027-01-02T17:00:00.000",
