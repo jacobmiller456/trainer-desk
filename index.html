@@ -589,8 +589,25 @@ footer{ border-top:4px solid var(--gold-dark); background:var(--forest-dark); pa
 .go-card .go-part + .go-part{ border-top:3px dashed var(--parchment-2); padding-top:14px; margin-top:4px; }
 .today-set-logo{ display:block; align-self:flex-start; }
 .today-set-logo img{ display:block; max-width:220px; max-height:84px; width:auto; height:auto; }
-.today-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; align-items:start; } /* cards keep their own height: no stretched blank space */
-@media (min-width:600px){ .today-grid #today-go{ grid-row:span 2; } } /* the tall GO card spans two rows: the cards after it fill the space beside it */
+.today-grid{ display:grid; grid-template-columns:1fr; gap:28px; align-items:start; }
+/* five sections, each with its own coloured heading; Cards & Pokédex side by side on wide screens */
+.td-band{ --acc:var(--gold); min-width:0; }
+.td-band[data-band="you"]{ --acc:#2A9D8F; } .td-band[data-band="go"]{ --acc:#2E9E5B; } .td-band[data-band="tcg"]{ --acc:#D89A1F; } .td-band[data-band="dex"]{ --acc:#C0392B; } .td-band[data-band="play"]{ --acc:#7A4FB5; }
+.td-band-h{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px 12px; margin:0 0 12px; padding:6px 10px 6px 14px; background:rgba(0,0,0,.28); border-left:6px solid var(--acc); border-radius:3px; }
+.td-band .hub-top .today-label{ display:none; } /* the section heading already says YOUR DAY */
+.td-band .hub-top{ justify-content:flex-end; }
+.td-band-h h2{ margin:0; font-family:var(--font-pixel); font-size:16px; line-height:1.5; color:#FFF8E7; letter-spacing:1px; text-shadow:2px 2px 0 rgba(0,0,0,.35); }
+.td-band-more{ display:inline-flex; align-items:center; min-height:44px; padding:0 4px; color:#FFE08A; font-weight:700; font-size:15px; text-decoration:underline; text-underline-offset:3px; }
+.td-band-body{ display:grid; grid-template-columns:1fr; gap:16px; }
+.td-quick{ display:flex; flex-wrap:wrap; gap:8px; }
+.td-quick a{ display:inline-flex; align-items:center; min-height:44px; padding:0 14px; border-radius:22px; background:rgba(255,248,231,.12); border:2px solid rgba(255,248,231,.35); color:#FFF8E7; font-weight:700; font-size:15px; text-decoration:none; }
+.td-quick a:hover, .td-quick a:focus-visible{ background:rgba(255,248,231,.22); }
+@media (min-width:900px){
+  .today-grid{ grid-template-columns:1fr 1fr; column-gap:20px; }
+  .td-band[data-band="you"], .td-band[data-band="go"], .td-band[data-band="play"]{ grid-column:1/-1; }
+  .td-band[data-band="play"] .td-band-body{ grid-template-columns:2fr 1fr; }
+  .td-band[data-band="play"] .puzzle-card{ grid-column:auto; }
+} /* cards keep their own height: no stretched blank space */
 .cd-mons.compact{ display:grid; grid-template-columns:repeat(auto-fill,minmax(128px,1fr)); gap:6px; }
 .cd-mons.compact .cd-mon{ padding:2px 6px 2px 2px; gap:6px; min-width:0; }
 .cd-mons.compact .cd-mon img, .cd-mons.compact .cd-mon .mono{ width:36px; height:36px; }
@@ -950,7 +967,11 @@ footer{ border-top:4px solid var(--gold-dark); background:var(--forest-dark); pa
     <h1>TRAINER DESK<br>TODAY</h1>
     <p id="today-date"></p>
   </div>
+  <!-- The Today page in five sections (Dec 2026): Your day, Pokémon GO, Cards & prices, Pokédex, Play. The cards keep their ids. -->
   <div class="today-grid">
+    <section class="td-band" data-band="you" aria-labelledby="band-you">
+      <div class="td-band-h"><h2 id="band-you"><span aria-hidden="true">⭐</span> YOUR DAY</h2></div>
+      <div class="td-band-body">
     <section class="ev pixel-box hub-card" id="today-hub" aria-label="Your day" data-acc="hub"></section>
     <section class="ev pixel-box app-card" id="today-app" aria-label="Install the app" data-acc="app" data-icon="📲" hidden>
       <div class="today-label">▸ GET THE APP</div>
@@ -966,18 +987,41 @@ footer{ border-top:4px solid var(--gold-dark); background:var(--forest-dark); pa
         <button type="button" class="link-btn" id="app-dismiss">Not now</button>
       </div>
     </section>
-    <section class="ev pixel-box puzzle-card" id="today-puzzle" data-acc="puzzle"></section>
+      </div>
+    </section>
+    <section class="td-band" data-band="go" aria-labelledby="band-go">
+      <div class="td-band-h"><h2 id="band-go"><span aria-hidden="true">📍</span> POKÉMON GO</h2><a class="td-band-more" href="/go/events">All events →</a></div>
+      <div class="td-band-body">
     <section class="ev pixel-box go-card" id="today-go" aria-label="Pokémon GO today" data-acc="go" data-icon="📍">
       <div class="go-part" id="today-event" aria-live="off"></div>
       <div class="go-part" id="today-cd"></div>
     </section>
-    <section class="ev pixel-box" id="today-potd" data-acc="dex" data-icon="📘"></section>
+      </div>
+    </section>
+    <section class="td-band" data-band="tcg" aria-labelledby="band-tcg">
+      <div class="td-band-h"><h2 id="band-tcg"><span aria-hidden="true">🃏</span> CARDS &amp; PRICES</h2><a class="td-band-more" href="/tcg" data-goto="tcg">Card browser →</a></div>
+      <div class="td-band-body">
     <section class="ev pixel-box" id="today-set" data-acc="tcg" data-icon="🃏"></section>
+        <nav class="td-quick" aria-label="Card shortcuts"><a href="/tcg/most-valuable-cards">💎 Most valuable</a><a href="/tcg?view=movers">📈 Price movers</a><a href="/tcg?view=watch">⭐ Watchlist</a></nav>
+      </div>
+    </section>
+    <section class="td-band" data-band="dex" aria-labelledby="band-dex">
+      <div class="td-band-h"><h2 id="band-dex"><span aria-hidden="true">📘</span> POKÉDEX</h2><a class="td-band-more" href="/pokedex" data-goto="pokedex">Open Pokédex →</a></div>
+      <div class="td-band-body">
+    <section class="ev pixel-box" id="today-potd" data-acc="dex" data-icon="📘"></section>
+      </div>
+    </section>
+    <section class="td-band" data-band="play" aria-labelledby="band-play">
+      <div class="td-band-h"><h2 id="band-play"><span aria-hidden="true">🎮</span> PLAY</h2><a class="td-band-more" href="/arena" data-goto="arena">Pixel Arena →</a></div>
+      <div class="td-band-body">
+    <section class="ev pixel-box puzzle-card" id="today-puzzle" data-acc="puzzle"></section>
     <section class="ev pixel-box" id="today-arena" data-acc="arena" data-icon="⚔️">
       <div class="today-label">▸ PIXEL ARENA</div>
       <h3>Battle royale, solo</h3>
       <div class="desc">Pick a fighter and outlast 11 computer-controlled rivals before the red zone closes in. A round takes about a minute.</div>
       <button type="button" class="today-btn" data-goto="arena">PLAY NOW</button>
+    </section>
+      </div>
     </section>
   </div>
 </div></div>
@@ -3788,7 +3832,7 @@ setInterval(async()=>{ await loadGoEvents(); renderEvents(); }, 15*60000); // re
     if(btn) btn.addEventListener("click",()=>{ const t=root.getAttribute("data-theme")==="dark"?"light":"dark"; apply(t); try{ localStorage.setItem("td-theme",t); }catch(e){} });
   })();
   const goTab=v=>{ const t=document.querySelector('.tab[data-view="'+v+'"]'); if(t) t.click(); };
-  document.addEventListener("click",e=>{ const b=e.target.closest("[data-goto]"); if(b) goTab(b.dataset.goto); });
+  document.addEventListener("click",e=>{ const b=e.target.closest("[data-goto]"); if(!b) return; if(b.tagName==="A"){ if(e.metaKey||e.ctrlKey||e.shiftKey) return; e.preventDefault(); } goTab(b.dataset.goto); }); // links with data-goto switch tabs in place
   $("today-date").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+" — here's what's on today.";
 
   function renderTodayEvent(){

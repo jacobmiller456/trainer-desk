@@ -44,7 +44,7 @@ const hub = page => page.evaluate(() => document.getElementById('today-hub').inn
   const logo = await page.$eval('#today-set .today-set-logo', a => a.getAttribute('href')).catch(() => '');
   const latest = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'tcgdata/sets.json'), 'utf8'))[0];
   check('latest TCG set card shows the set logo (hotlinked), linking to the set', !!latest.logo ? logo === '/tcg?set=' + latest.id : true, { logo, latest: latest.id });
-  check('hub is the first card on Today', await page.$eval('.today-grid', g => g.firstElementChild.id === 'today-hub'));
+  check('hub is the first card on Today (in the first section, YOUR DAY)', await page.$eval('.today-grid', g => g.querySelector('.ev').id === 'today-hub' && g.firstElementChild.dataset.band === 'you'));
   check('fresh: both dailies unchecked with PLAY buttons, streak 0', /Who's That Pokémon\? #\d+/.test(t) && /Arena Daily Challenge #\d+/.test(t) && (await page.$$eval('#today-hub .hub-check.todo', n => n.map(x => x.className + x.textContent).join())) === 'hub-check todo puzzle?,hub-check todo arena⚔' && /0 of 2 daily games done/.test(t) && (await page.$$eval('#today-hub .hub-btn', b => b.filter(x => x.textContent === 'PLAY').length)) === 2 && /🔥 Start a streak today!/.test(t), t);
   check('fresh: Arena row names today\'s fighter', /You're \S+.* today/.test(t), t);
   check('fresh: shiny row invites you to start your collection', /Mark your shinies in My Collection/.test(t));
