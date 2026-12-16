@@ -484,6 +484,15 @@
    "spotlight": null
   },
   {
+   "id": "earn-xp-every-day",
+   "name": "Earn XP Every Day",
+   "type": "timed-research",
+   "start": "2026-12-15T10:00:00.000",
+   "end": "2027-01-03T10:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "gbl-daydream-destinations-ultra-league-mega-edition-holiday-cup-great-league-edition",
    "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
    "type": "go-battle-league",
@@ -626,6 +635,15 @@
     ],
     "bonus": "2× Catch XP"
    }
+  },
+  {
+   "id": "holiday-gift-timed-research",
+   "name": "Holiday Gift Timed Research",
+   "type": "timed-research",
+   "start": "2026-12-25T00:00:00.000",
+   "end": "2026-12-28T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
   },
   {
    "id": "chingling-hatch-day-2026",
@@ -873,7 +891,7 @@
   },
   {
    "id": "january-communityday2027",
-   "name": "January Community Day",
+   "name": "Charcadet Community Day",
    "type": "community-day",
    "start": "2027-01-16T14:00:00.000",
    "end": "2027-01-16T17:00:00.000",
