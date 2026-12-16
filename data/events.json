@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15",
+ "fetchedAt": "2026-12-16",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -29,29 +29,11 @@
    "spotlight": null
   },
   {
-   "id": "go-wild-area-gigantamax-machamp-power-up-timed-research",
-   "name": "GO Wild Area: Gigantamax Machamp Power Up! Timed Research",
-   "type": "timed-research",
-   "start": "2026-11-06T10:00:00.000",
-   "end": "2026-11-15T23:59:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
    "id": "gbl-twilight-trails-great-league-ultra-league-mega-edition-2026-go-laic-cup",
    "name": "Great League, Ultra League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
    "type": "go-battle-league",
    "start": "2026-11-10T21:00:00.000Z",
    "end": "2026-11-17T21:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "pokemon-go-wild-area-2026-global",
-   "name": "Pokémon GO Wild Area 2026: Global",
-   "type": "wild-area",
-   "start": "2026-11-14T10:00:00.000",
-   "end": "2026-11-15T18:00:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -748,6 +730,24 @@
    "spotlight": null
   },
   {
+   "id": "max-mondays-2027-01-04",
+   "name": "Dynamax Roggenrola during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-04T06:00:00.000",
+   "end": "2027-01-04T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "winter-marathon-warming-up-2027",
+   "name": "Winter Marathon: Warming Up",
+   "type": "event",
+   "start": "2027-01-05T10:00:00.000",
+   "end": "2027-01-11T20:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "gbl-daydream-destinations-great-league-mega-edition-fighting-cup-great-league-edition",
    "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
    "type": "go-battle-league",
@@ -757,11 +757,65 @@
    "spotlight": null
   },
   {
+   "id": "mega-latios-in-mega-raids-january-2027",
+   "name": "Mega Latios in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-06T06:00:00.000",
+   "end": "2027-01-12T22:00:00.000",
+   "bosses": [
+    "Mega Latios"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "shadow-palkia-in-shadow-raids-january-2027",
+   "name": "Shadow Palkia in Shadow Raids",
+   "type": "raid-battles",
+   "start": "2027-01-06T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "bosses": [
+    "Palkia"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20270106",
+   "name": "Mega Latios Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-06T18:00:00.000",
+   "end": "2027-01-06T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-07",
+   "name": "Machop Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2027-01-07T18:00:00.000",
+   "end": "2027-01-07T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Machop"
+    ],
+    "bonus": "2× Transfer Candy"
+   }
+  },
+  {
    "id": "super-mega-raid-day-january-2027",
    "name": "Super Mega Raid Day",
    "type": "raid-day",
    "start": "2027-01-09T14:00:00.000",
    "end": "2027-01-09T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "max-mondays-2027-01-11",
+   "name": "Dynamax Slowpoke during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-11T06:00:00.000",
+   "end": "2027-01-11T21:00:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -784,11 +838,63 @@
    "spotlight": null
   },
   {
+   "id": "mega-latias-in-mega-raids-january-2027",
+   "name": "Mega Latias in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-13T06:00:00.000",
+   "end": "2027-01-19T22:00:00.000",
+   "bosses": [
+    "Mega Latias"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20270113",
+   "name": "Mega Latias Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-13T18:00:00.000",
+   "end": "2027-01-13T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-14",
+   "name": "Shroomish Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2027-01-14T18:00:00.000",
+   "end": "2027-01-14T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Shroomish"
+    ],
+    "bonus": "2× Catch Stardust"
+   }
+  },
+  {
    "id": "january-communityday2027",
    "name": "January Community Day",
    "type": "community-day",
    "start": "2027-01-16T14:00:00.000",
    "end": "2027-01-16T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "max-mondays-2027-01-18",
+   "name": "Dynamax Mareanie during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-18T06:00:00.000",
+   "end": "2027-01-18T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gone-fishing-2027",
+   "name": "Gone Fishing",
+   "type": "event",
+   "start": "2027-01-19T10:00:00.000",
+   "end": "2027-01-25T20:00:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -802,11 +908,69 @@
    "spotlight": null
   },
   {
+   "id": "mega-mawile-in-mega-raids-january-2027",
+   "name": "Mega Mawile in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-20T06:00:00.000",
+   "end": "2027-01-26T22:00:00.000",
+   "bosses": [
+    "Mega Mawile"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+   "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2027-01-20T06:00:00.000",
+   "end": "2027-01-26T22:00:00.000",
+   "bosses": [
+    "Raikou",
+    "Entei",
+    "Suicune"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20270120",
+   "name": "Raikou, Entei, and Suicune Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-20T18:00:00.000",
+   "end": "2027-01-20T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-21",
+   "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2027-01-21T18:00:00.000",
+   "end": "2027-01-21T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Goldeen",
+     "Remoraid",
+     "Finneon"
+    ],
+    "bonus": "2× Evolution XP"
+   }
+  },
+  {
    "id": "max-battle-day-january-2027",
    "name": "Max Battle Day",
    "type": "max-battles",
    "start": "2027-01-23T14:00:00.000",
    "end": "2027-01-23T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "max-mondays-2027-01-25",
+   "name": "Dynamax Trapinch during Max Monday",
+   "type": "max-mondays",
+   "start": "2027-01-25T06:00:00.000",
+   "end": "2027-01-25T21:00:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -827,6 +991,51 @@
    "end": "2027-02-02T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
+  },
+  {
+   "id": "mega-steelix-in-mega-raids-january-2027",
+   "name": "Mega Steelix in Mega Raids",
+   "type": "raid-battles",
+   "start": "2027-01-27T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "bosses": [
+    "Mega Steelix"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "reshiram-in-5-star-raid-battles-january-2027",
+   "name": "Reshiram in 5-star Raid Battles",
+   "type": "raid-battles",
+   "start": "2027-01-27T06:00:00.000",
+   "end": "2027-02-02T22:00:00.000",
+   "bosses": [
+    "Reshiram"
+   ],
+   "spotlight": null
+  },
+  {
+   "id": "raidhour20270127",
+   "name": "Reshiram Raid Hour",
+   "type": "raid-hour",
+   "start": "2027-01-27T18:00:00.000",
+   "end": "2027-01-27T19:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "pokemonspotlighthour2027-01-28",
+   "name": "Stunky Spotlight Hour",
+   "type": "pokemon-spotlight-hour",
+   "start": "2027-01-28T18:00:00.000",
+   "end": "2027-01-28T19:00:00.000",
+   "bosses": [],
+   "spotlight": {
+    "mons": [
+     "Stunky"
+    ],
+    "bonus": "2× Catch XP"
+   }
   },
   {
    "id": "super-mega-raid-day-january-30-2027",
