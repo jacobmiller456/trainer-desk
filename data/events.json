@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17",
+ "fetchedAt": "2026-12-18",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -25,15 +25,6 @@
    "type": "go-pass",
    "start": "2026-11-03T10:00:00.000",
    "end": "2026-12-01T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "gbl-twilight-trails-great-league-ultra-league-mega-edition-2026-go-laic-cup",
-   "name": "Great League, Ultra League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-10T21:00:00.000Z",
-   "end": "2026-11-17T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
   },
@@ -90,7 +81,7 @@
    "id": "duolingo-timed-research-2026",
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "timed-research",
-   "start": "2026-11-17T10:00:00.000",
+   "start": "2026-11-17T01:00:00.000Z",
    "end": "2026-12-31T23:59:00.000",
    "bosses": [],
    "spotlight": null
@@ -811,6 +802,15 @@
    }
   },
   {
+   "id": "froslass-super-mega-raid-day-2027",
+   "name": "Froslass Super Mega Raid Day",
+   "type": "raid-day",
+   "start": "2027-01-09T14:00:00.000",
+   "end": "2027-01-09T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
    "id": "super-mega-raid-day-january-2027",
    "name": "Super Mega Raid Day",
    "type": "raid-day",
@@ -886,6 +886,15 @@
    "type": "community-day",
    "start": "2027-01-16T14:00:00.000",
    "end": "2027-01-16T17:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "gigantamax-inteleon-max-battle-day-makeup",
+   "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+   "type": "max-battles",
+   "start": "2027-01-17T14:00:00.000",
+   "end": "2027-01-17T17:00:00.000",
    "bosses": [],
    "spotlight": null
   },
