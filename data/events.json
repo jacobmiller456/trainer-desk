@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18",
+ "fetchedAt": "2026-12-19",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -83,15 +83,6 @@
    "type": "timed-research",
    "start": "2026-11-17T01:00:00.000Z",
    "end": "2026-12-31T23:59:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "raidhour20261118",
-   "name": "Cresselia and Darkrai Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-11-18T18:00:00.000",
-   "end": "2026-11-18T19:00:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -735,6 +726,15 @@
    "type": "max-mondays",
    "start": "2027-01-04T06:00:00.000",
    "end": "2027-01-04T21:00:00.000",
+   "bosses": [],
+   "spotlight": null
+  },
+  {
+   "id": "go-pass-january-2027",
+   "name": "GO Pass: January",
+   "type": "go-pass",
+   "start": "2027-01-05T10:00:00.000",
+   "end": "2027-02-02T10:00:00.000",
    "bosses": [],
    "spotlight": null
   },
