@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-19",
+ "fetchedAt": "2026-12-20",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -25,15 +25,6 @@
    "type": "go-pass",
    "start": "2026-11-03T10:00:00.000",
    "end": "2026-12-01T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "minior-showers-leonids-2026",
-   "name": "Minior Showers: Leonids 2026",
-   "type": "event",
-   "start": "2026-11-14T17:00:00.000",
-   "end": "2026-11-19T23:59:00.000",
    "bosses": [],
    "spotlight": null
   },
@@ -94,22 +85,6 @@
    "end": "2026-11-25T21:00:00.000Z",
    "bosses": [],
    "spotlight": null
-  },
-  {
-   "id": "pokemonspotlighthour2026-11-19",
-   "name": "Grookey, Scorbunny, and Sobble Spotlight Hour",
-   "type": "pokemon-spotlight-hour",
-   "start": "2026-11-19T18:00:00.000",
-   "end": "2026-11-19T19:00:00.000",
-   "bosses": [],
-   "spotlight": {
-    "mons": [
-     "Grookey",
-     "Scorbunny",
-     "Sobble"
-    ],
-    "bonus": "2× Catch Candy"
-   }
   },
   {
    "id": "eternamax-eternatus-max-battles-2026",
