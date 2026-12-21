@@ -48,6 +48,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/hybrid-refresh.css">
 <style>
 
 :root{
@@ -968,6 +969,37 @@ footer{ border-top:4px solid var(--gold-dark); background:var(--forest-dark); pa
     <p id="today-date"></p>
   </div>
   <!-- The Today page in five sections (Dec 2026): Your day, Pokémon GO, Cards & prices, Pokédex, Play. The cards keep their ids. -->
+  <section class="td-hero" aria-labelledby="td-hero-title">
+    <div class="td-hero-copy">
+      <div class="td-eyebrow"><span class="td-live-dot"></span> YOUR TRAINER HUB</div>
+      <h1 id="td-hero-title">Your Pokémon world.<br><em>All in one place.</em></h1>
+      <p>Track GO events, discover cards, build your collection, and jump into a battle. Your next adventure starts here.</p>
+      <div class="td-hero-actions">
+        <button type="button" class="td-primary-cta" data-goto="go">Explore Pokémon GO <span aria-hidden="true">↗</span></button>
+        <button type="button" class="td-secondary-cta" data-goto="tcg">Explore the TCG <span aria-hidden="true">↗</span></button>
+      </div>
+      <form class="td-hero-search" id="td-hero-search" role="search">
+        <span class="td-search-icon" aria-hidden="true">⌕</span>
+        <input id="td-hero-query" type="search" placeholder="Search a Pokémon or a card…" aria-label="Search Pokémon GO or Pokémon TCG">
+        <select id="td-hero-mode" aria-label="Search in"><option value="tcg">TCG cards</option><option value="go">Pokémon GO</option></select>
+        <button type="submit" aria-label="Search">Search <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="td-hero-foot"><span>✦</span> Free trainer tools, updated throughout the day</div>
+    </div>
+    <div class="td-hero-art" aria-label="Trainer Desk Pokémon artwork">
+      <div class="td-art-glow"></div>
+      <div class="td-art-orbit td-orbit-one"></div><div class="td-art-orbit td-orbit-two"></div>
+      <img src="/assets/og-image.jpg" alt="Trainer Desk Pokémon GO and trading card collection artwork">
+      <div class="td-art-tag td-tag-go"><span>⚡</span><b>GO TRACKER</b><small>Events &amp; raids</small></div>
+      <div class="td-art-tag td-tag-tcg"><span>✦</span><b>TCG HUB</b><small>Cards &amp; prices</small></div>
+    </div>
+  </section>
+  <div class="td-feature-strip" aria-label="Trainer Desk features">
+    <div><span class="td-feature-icon">⚡</span><span><b>GO EVENTS</b><small>Never miss a raid</small></span></div>
+    <div><span class="td-feature-icon">🃏</span><span><b>TCG COLLECTION</b><small>Cards, prices &amp; binder</small></span></div>
+    <div><span class="td-feature-icon">📘</span><span><b>POKÉDEX</b><small>Explore every Pokémon</small></span></div>
+    <div><span class="td-feature-icon">🎮</span><span><b>PIXEL ARENA</b><small>Play a quick battle</small></span></div>
+  </div>
   <div class="today-grid">
     <section class="td-band" data-band="you" aria-labelledby="band-you">
       <div class="td-band-h"><h2 id="band-you"><span aria-hidden="true">⭐</span> YOUR DAY</h2></div>
@@ -5067,6 +5099,29 @@ loadSets();
   }
   $("bk-undo").addEventListener("click",()=>{ const u=J(get(UNDO)); if(u&&typeof u==="object") apply(u,false); });
   window.__backup={ KEYS, summary, current };
+})();
+</script>
+<script>
+(function(){
+  var form=document.getElementById('td-hero-search');
+  if(!form)return;
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    var query=(document.getElementById('td-hero-query').value||'').trim();
+    if(!query)return;
+    var mode=document.getElementById('td-hero-mode').value;
+    var tab=document.querySelector('.tab[data-view="'+mode+'"]');
+    if(tab)tab.click();
+    if(mode==='go'){
+      var target=document.getElementById('tc-name');
+      var goForm=document.getElementById('tc-form');
+      if(target&&goForm){target.value=query;target.dispatchEvent(new Event('input',{bubbles:true}));goForm.requestSubmit();}
+    }else{
+      var target=document.getElementById('scan-q');
+      var tcgForm=document.getElementById('scan-form');
+      if(target&&tcgForm){target.value=query;tcgForm.requestSubmit();}
+    }
+  });
 })();
 </script>
 </body>
