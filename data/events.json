@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23",
+ "fetchedAt": "2026-12-24",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -60,15 +60,6 @@
    "spotlight": null
   },
   {
-   "id": "dynamax-trails-2026",
-   "name": "Dynamax Trails",
-   "type": "event",
-   "start": "2026-11-16T10:00:00.000",
-   "end": "2026-11-23T20:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
    "id": "duolingo-timed-research-2026",
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "timed-research",
@@ -83,15 +74,6 @@
    "type": "go-battle-league",
    "start": "2026-11-18T21:00:00.000Z",
    "end": "2026-11-25T21:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "max-mondays-2026-11-23",
-   "name": "Dynamax Espurr during Max Monday",
-   "type": "max-mondays",
-   "start": "2026-11-23T06:00:00.000",
-   "end": "2026-11-23T21:00:00.000",
    "bosses": [],
    "spotlight": null
   },
