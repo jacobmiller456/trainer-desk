@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24",
+ "fetchedAt": "2026-12-25",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -26,26 +26,6 @@
    "start": "2026-11-03T10:00:00.000",
    "end": "2026-12-01T10:00:00.000",
    "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "cresselia-darkrai-in-5-star-raid-battles-november-2026",
-   "name": "Cresselia and Darkrai in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-11-24T22:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "mega-banette-in-mega-raids-november-2026",
-   "name": "Mega Banette in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-11-24T22:00:00.000",
-   "bosses": [
-    "Mega Banette"
-   ],
    "spotlight": null
   },
   {
