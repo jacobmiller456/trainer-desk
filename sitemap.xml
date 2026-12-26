@@ -1271,9 +1271,9 @@
   <url><loc>https://www.trainerdesk.net/card/articuno-supreme-victors-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/garchomp-lv-x-majestic-dawn-97</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/articuno-skyridge-h3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/reshiram-ex-white-flare-173</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dialga-g-lv-x-platinum-122</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaines-arcanine-gym-challenge-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/reshiram-ex-white-flare-173</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/armored-mewtwo-sm-black-star-promos-sm228</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/paradise-resort-mega-evolution-black-star-promos-092</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/eevee-and-snorlax-gx-team-up-191</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1455,7 +1455,6 @@
   <url><loc>https://www.trainerdesk.net/card/greninja-ex-twilight-masquerade-214</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-and-zekrom-gx-team-up-184</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/primal-groudon-ex-primal-clash-151</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-rayquaza-ex-delta-reign-138</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rosa-cosmic-eclipse-236</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pokemon-fan-club-pop-series-4-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tropical-wind-nintendo-black-star-promos-26</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1466,6 +1465,7 @@
   <url><loc>https://www.trainerdesk.net/card/piloswine-skyridge-h22</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raichu-fossil-14</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/light-jolteon-neo-destiny-48</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-rayquaza-ex-delta-reign-138</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bianca-boundaries-crossed-147</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mew-legend-maker-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-call-of-legends-22</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1564,11 +1564,11 @@
   <url><loc>https://www.trainerdesk.net/card/kyogre-ex-primal-clash-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mew-expedition-base-set-55</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/espeon-neo-discovery-20</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/glaceon-ex-prismatic-evolutions-150</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mega-charizard-y-ex-ascended-heroes-294</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tyranitar-aquapolis-40</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tyranitar-aquapolis-h28</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-and-darkrai-gx-sm-black-star-promos-sm241</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/glaceon-ex-prismatic-evolutions-150</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/aerodactyl-v-lost-origin-180</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/articuno-fossil-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/eevee-and-snorlax-gx-sm-black-star-promos-sm169</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1578,10 +1578,10 @@
   <url><loc>https://www.trainerdesk.net/card/pikachu-nintendo-black-star-promos-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/scizor-aquapolis-h21</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blastoise-ex-xy-142</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/team-rockets-mewtwo-ex-ascended-heroes-281</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-ex-crystal-guardians-90</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/salamence-ex-deoxys-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/arceus-lv-x-arceus-95</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/team-rockets-mewtwo-ex-ascended-heroes-281</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/haunter-fossil-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/snorlax-skyridge-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zekrom-ex-black-bolt-166</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1601,12 +1601,12 @@
   <url><loc>https://www.trainerdesk.net/card/moltres-ex-firered-and-leafgreen-115</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/porygon2-neo-revelation-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/jirachi-ex-plasma-blast-98</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-charizard-x-ex-phantasmal-flames-130</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/jirachi-deoxys-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/espeon-ex-prismatic-evolutions-155</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/darkrai-and-cresselia-legend-hs-triumphant-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/alph-lithograph-hs-undaunted-three</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/espeon-ex-prismatic-evolutions-155</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pichu-neo-genesis-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-charizard-x-ex-phantasmal-flames-130</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-plasma-freeze-64</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vulpix-platinum-sh6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/moltres-fossil-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1701,7 +1701,6 @@
   <url><loc>https://www.trainerdesk.net/card/flareon-ex-prismatic-evolutions-146</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/thundurus-ex-plasma-freeze-110</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vileplume-aquapolis-h31</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-lucario-ex-mega-evolution-179</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/gallade-e4-lv-x-rising-rivals-106</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/latias-ex-surging-sparks-239</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zapdos-ex-nintendo-black-star-promos-33</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1709,12 +1708,12 @@
   <url><loc>https://www.trainerdesk.net/card/charizard-expedition-base-set-40</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sharpedo-ex-deoxys-104</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/arcanine-skyridge-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-lucario-ex-mega-evolution-179</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mr-mime-ex-firered-and-leafgreen-110</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bagon-arceus-sh10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/kingdra-aquapolis-h14</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blissey-ex-unseen-forces-101</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/magikarp-mcdonalds-collection-2016-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/cynthias-garchomp-ex-destined-rivals-232</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/grovyle-nintendo-black-star-promos-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/clefable-jungle-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-ruby-and-sapphire-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1726,6 +1725,7 @@
   <url><loc>https://www.trainerdesk.net/card/salamence-lv-x-arceus-98</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blastoise-base-set-2-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/togetic-neo-genesis-16</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/cynthias-garchomp-ex-destined-rivals-232</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-vaporeon-legendary-collection-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-lucario-ex-furious-fists-113</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lugia-gx-lost-thunder-207</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1765,8 +1765,8 @@
   <url><loc>https://www.trainerdesk.net/card/pikachu-vmax-vivid-voltage-188</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/alph-lithograph-hs-triumphant-four</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/venusaur-legendary-collection-18</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/reshiram-ex-white-flare-166</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zekrom-black-and-white-114</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/reshiram-ex-white-flare-166</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/charmeleon-team-rocket-returns-110</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/venusaur-base-15</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blissey-aquapolis-h6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1878,7 +1878,6 @@
   <url><loc>https://www.trainerdesk.net/card/m-tyranitar-ex-ancient-origins-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ditto-delta-species-39</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sableye-sandstorm-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-darkrai-ex-pitch-black-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/electabuzz-ex-ruby-and-sapphire-97</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ampharos-unseen-forces-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/unown-a-neo-discovery-14</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1893,6 +1892,7 @@
   <url><loc>https://www.trainerdesk.net/card/igglybuff-skyridge-67</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/espeon-and-deoxys-gx-sm-black-star-promos-sm240</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/jolteon-unseen-forces-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-darkrai-ex-pitch-black-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/reshiram-black-and-white-113</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mega-greninja-ex-chaos-rising-116</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-donphan-neo-destiny-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1906,7 +1906,6 @@
   <url><loc>https://www.trainerdesk.net/card/dragonite-fossil-19</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-raichu-legendary-collection-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/groudon-hidden-legends-102</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-dragonite-ex-ascended-heroes-295</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/slowbro-unseen-forces-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dedenne-mcdonalds-collection-2016-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vileplume-southern-islands-17</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1917,6 +1916,7 @@
   <url><loc>https://www.trainerdesk.net/card/arceus-and-dialga-and-palkia-gx-cosmic-eclipse-258</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/charmeleon-stormfront-102</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ampharos-neo-genesis-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-dragonite-ex-ascended-heroes-295</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/delcatty-ex-crystal-guardians-91</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/plusle-dragon-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/nidoqueen-jungle-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1962,8 +1962,8 @@
   <url><loc>https://www.trainerdesk.net/card/mega-venusaur-ex-mega-evolution-177</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raichu-lv-x-stormfront-99</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/swampert-ruby-and-sapphire-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/cherrim-pokemon-rumble-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mega-greninja-ex-chaos-rising-122</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/cherrim-pokemon-rumble-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-charizard-ex-evolutions-101</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/crawdaunt-ex-holon-phantoms-99</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vaporeon-skyridge-33</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2135,8 +2135,8 @@
   <url><loc>https://www.trainerdesk.net/card/kingdra-ex-dragon-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/erikas-kindness-gym-challenge-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-ampharos-ex-ancient-origins-88</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-zygarde-ex-perfect-order-124</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/electivire-fb-lv-x-supreme-victors-144</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-zygarde-ex-perfect-order-124</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ninetales-call-of-legends-17</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mewtwo-base-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/groudon-ex-dark-explorers-54</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2168,7 +2168,6 @@
   <url><loc>https://www.trainerdesk.net/card/heatran-lv-x-stormfront-97</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tyranitar-mysterious-treasures-17</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/exploud-ex-crystal-guardians-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/lillies-clefairy-ex-journey-together-184</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ceruledge-ex-prismatic-evolutions-147</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/aggron-ex-crystal-guardians-89</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ariados-aquapolis-h3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2177,11 +2176,11 @@
   <url><loc>https://www.trainerdesk.net/card/flareon-v-swsh-black-star-promos-swsh179</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vileplume-expedition-base-set-31</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/altaria-deoxys-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/lillies-clefairy-ex-journey-together-184</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/steelix-skyridge-31</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/golem-ex-dragon-91</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bulbasaur-stellar-crown-143</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cubone-expedition-base-set-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/meowth-ex-perfect-order-121</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-tyranitar-team-rocket-returns-19</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-alakazam-ex-fates-collide-118</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/aerodactyl-legend-maker-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2189,6 +2188,7 @@
   <url><loc>https://www.trainerdesk.net/card/swablu-platinum-sh5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/flareon-skyridge-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sceptile-stormfront-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/meowth-ex-perfect-order-121</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-vmax-evolving-skies-214</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/gardevoir-ex-primal-clash-155</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/light-slowbro-neo-destiny-51</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2306,7 +2306,6 @@
   <url><loc>https://www.trainerdesk.net/card/azumarill-team-rocket-returns-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-gx-celestial-storm-153</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/suicune-aquapolis-37</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/team-rockets-nidoking-ex-destined-rivals-233</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ditto-delta-species-64</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sableye-crystal-guardians-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/charizard-vstar-brilliant-stars-174</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2318,6 +2317,7 @@
   <url><loc>https://www.trainerdesk.net/card/greninja-gx-forbidden-light-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bulbasaur-swsh-black-star-promos-swsh303</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/persian-shrouded-fable-78</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/team-rockets-nidoking-ex-destined-rivals-233</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sceptile-ex-ancient-origins-84</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lunala-gx-ultra-prism-172</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-fb-supreme-victors-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2393,7 +2393,6 @@
   <url><loc>https://www.trainerdesk.net/card/electrode-hs-triumphant-93</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-houndoom-ex-breakthrough-154</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mimikyu-v-battle-styles-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/hydreigon-ex-white-flare-169</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cheren-boundaries-crossed-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-hypno-team-rocket-returns-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zygarde-gx-forbidden-light-136</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2410,11 +2409,11 @@
   <url><loc>https://www.trainerdesk.net/card/dark-omastar-neo-destiny-19</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pichu-expedition-base-set-58</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/staraptor-fb-lv-x-supreme-victors-147</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/hydreigon-ex-white-flare-169</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/arceus-arceus-ar2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/togetic-aquapolis-39</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/jirachi-hidden-legends-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raikou-hgss-black-star-promos-hgss19</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/chandelure-white-flare-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/morpeko-ex-pitch-black-117</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/stevens-metagross-ex-ascended-heroes-289</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/groudon-call-of-legends-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2423,6 +2422,7 @@
   <url><loc>https://www.trainerdesk.net/card/origin-forme-dialga-v-astral-radiance-177</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/reshiram-and-charizard-gx-unbroken-bonds-20</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pidgeot-southern-islands-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/chandelure-white-flare-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/morpeko-paradox-rift-206</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/jessie-and-james-hidden-fates-68</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/crobat-skyridge-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2660,7 +2660,6 @@
   <url><loc>https://www.trainerdesk.net/card/electabuzz-best-of-game-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lugia-vstar-silver-tempest-202</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lucario-and-melmetal-gx-unbroken-bonds-203</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-absol-ex-mega-evolution-180</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raichu-heartgold-and-soulsilver-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sawsbuck-temporal-forces-166</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/metagross-gx-guardians-rising-157</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2669,6 +2668,7 @@
   <url><loc>https://www.trainerdesk.net/card/raichu-neo-revelation-21</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/eevee-mcdonalds-collection-2018-11</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/primeape-southern-islands-18</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-absol-ex-mega-evolution-180</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-ursaring-neo-destiny-21</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bulbasaur-expedition-base-set-94</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/celebi-ex-boundaries-crossed-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2679,11 +2679,11 @@
   <url><loc>https://www.trainerdesk.net/card/umbreon-ex-mega-evolution-black-star-promos-110</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hydreigon-ex-roaring-skies-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ho-oh-secret-wonders-10</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/volcarona-black-bolt-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-meganium-ex-ascended-heroes-272</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lugia-swsh-black-star-promos-swsh069</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/volcarona-black-bolt-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lightning-energy-call-of-legends-91</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/vaporeon-jungle-28</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-meganium-ex-ascended-heroes-272</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/gyarados-vmax-evolving-skies-207</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/trevenant-and-dusknoir-gx-sm-black-star-promos-sm217</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/victreebel-firered-and-leafgreen-17</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2746,11 +2746,11 @@
   <url><loc>https://www.trainerdesk.net/card/bosss-orders-rebel-clash-200</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/chansey-twilight-masquerade-187</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/iron-valiant-ex-prismatic-evolutions-157</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mistys-psyduck-destined-rivals-193</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/moltres-and-zapdos-and-articuno-gx-hidden-fates-66</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/magneton-skyridge-20</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/plusle-hidden-legends-69</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pheromosa-and-buzzwole-gx-unbroken-bonds-215</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mistys-psyduck-destined-rivals-193</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ninetales-v-rebel-clash-177</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dialga-ex-plasma-blast-65</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mistys-wish-gym-challenge-108</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2882,8 +2882,9 @@
   <url><loc>https://www.trainerdesk.net/card/lucky-stadium-neo-destiny-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/scyther-aquapolis-57</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/kirlia-scarlet-and-violet-212</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-zygarde-ex-perfect-order-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rhydon-skyridge-29</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-zygarde-ex-perfect-order-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/ns-zoroark-ex-journey-together-185</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/plusle-paradox-rift-193</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/reshiram-legendary-treasures-28</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/reshiram-legendary-treasures-rc22</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2892,7 +2893,6 @@
   <url><loc>https://www.trainerdesk.net/card/flygon-gx-cosmic-eclipse-256</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lillie-sun-and-moon-147</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/giratina-ex-dragons-exalted-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/ns-zoroark-ex-journey-together-185</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/winona-roaring-skies-108</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mew-evolutions-53</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/totodile-neo-destiny-85</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2902,25 +2902,25 @@
   <url><loc>https://www.trainerdesk.net/card/slowpoke-aquapolis-108</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mankey-aquapolis-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/decidueye-gx-guardians-rising-146</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-hawlucha-ex-ascended-heroes-283</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cubone-aquapolis-72</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/houndour-skyridge-66</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/marshadow-and-machamp-gx-unbroken-bonds-82</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/dwebble-black-bolt-129</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/team-magmas-aggron-team-magma-vs-team-aqua-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zapdos-ex-plasma-storm-48</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/charizard-vmax-swsh-black-star-promos-swsh261</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-v-vivid-voltage-170</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/staryu-skyridge-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/lilligant-black-bolt-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/kangaskhan-firered-and-leafgreen-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/palkia-g-platinum-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/venusaur-expedition-base-set-67</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/dwebble-black-bolt-129</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lt-surges-eevee-gym-challenge-51</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ampharos-platinum-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/latias-pop-series-7-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/poliwhirl-151-176</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/politoed-legends-awakened-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/lilligant-black-bolt-92</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-hawlucha-ex-ascended-heroes-283</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/togepi-neo-genesis-51</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/flygon-pop-series-4-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-lost-thunder-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2935,7 +2935,6 @@
   <url><loc>https://www.trainerdesk.net/card/dragonite-fb-supreme-victors-56</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/metal-energy-call-of-legends-95</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/piplup-pop-series-6-15</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/krookodile-black-bolt-137</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/kabutops-majestic-dawn-6</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/butterfree-expedition-base-set-38</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/brigette-breakthrough-161</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2946,6 +2945,7 @@
   <url><loc>https://www.trainerdesk.net/card/shining-arceus-shining-legends-57</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/camerupt-deoxys-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-neo-genesis-70</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/krookodile-black-bolt-137</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-scarlet-and-violet-black-star-promos-101</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/glaceon-vmax-evolving-skies-208</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pokemon-park-aquapolis-131</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2963,7 +2963,6 @@
   <url><loc>https://www.trainerdesk.net/card/porygon2-unseen-forces-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/latios-ex-trainer-kit-latios-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rayquaza-ex-roaring-skies-60</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-clefable-ex-perfect-order-119</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dragonair-151-181</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/politoed-hs-unleashed-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/electrode-hidden-legends-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2975,6 +2974,7 @@
   <url><loc>https://www.trainerdesk.net/card/ampharos-gx-team-up-163</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/bidoof-pop-series-6-11</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-and-zekrom-gx-sm-black-star-promos-sm248</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-clefable-ex-perfect-order-119</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/greninja-unbroken-bonds-117</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/marill-paldea-evolved-204</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/venonat-skyridge-112</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -2990,9 +2990,9 @@
   <url><loc>https://www.trainerdesk.net/card/jolteon-ex-generations-28</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/xerneas-gx-forbidden-light-126</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/snorlax-gx-sm-black-star-promos-sm05</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/gholdengo-ex-prismatic-evolutions-164</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dragonite-plasma-freeze-83</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/chansey-base-set-2-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/gholdengo-ex-prismatic-evolutions-164</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blastoise-vmax-swsh-black-star-promos-swsh103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/victreebel-legend-maker-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/poliwrath-base-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3036,7 +3036,6 @@
   <url><loc>https://www.trainerdesk.net/card/entei-gx-shining-legends-74</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ninetales-obsidian-flames-199</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dratini-neo-destiny-63</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/hilda-white-flare-171</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mew-ex-151-193</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/totodile-expedition-base-set-134</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rowlet-and-alolan-exeggutor-gx-unified-minds-214</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3050,6 +3049,7 @@
   <url><loc>https://www.trainerdesk.net/card/gliscor-hs-undaunted-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lapras-gx-sun-and-moon-151</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blacephalon-gx-lost-thunder-219</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/hilda-white-flare-171</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/minun-hidden-legends-67</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mega-zeraora-ex-pitch-black-114</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/espeon-gx-sun-and-moon-140</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3076,7 +3076,6 @@
   <url><loc>https://www.trainerdesk.net/card/skarmory-neo-revelation-23</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/marshadow-gx-burning-shadows-156</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sceptile-great-encounters-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/emboar-white-flare-98</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tauros-firered-and-leafgreen-16</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/houndoom-hs-undaunted-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lysandre-flashfire-104</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3084,6 +3083,7 @@
   <url><loc>https://www.trainerdesk.net/card/rockets-secret-experiment-gym-challenge-120</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/moltres-fossil-27</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mistys-psyduck-gym-challenge-90</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/emboar-white-flare-98</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mewtwo-vstar-pokemon-go-86</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/charmander-paldean-fates-109</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-ex-30th-celebration-150</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3124,8 +3124,8 @@
   <url><loc>https://www.trainerdesk.net/card/mimikyu-sm-black-star-promos-sm29</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/infernape-diamond-and-pearl-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/ampharos-aquapolis-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/roaring-moon-ex-paradox-rift-251</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/klinklang-black-bolt-141</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/roaring-moon-ex-paradox-rift-251</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/arceus-and-dialga-and-palkia-gx-cosmic-eclipse-156</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/growlithe-aquapolis-80</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pikachu-expedition-base-set-124</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3183,13 +3183,13 @@
   <url><loc>https://www.trainerdesk.net/card/genesect-v-fusion-strike-255</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mesprit-mysterious-treasures-14</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lucario-gl-rising-rivals-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/rosas-encouragement-perfect-order-123</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/shaymin-ex-roaring-skies-106</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sudowoodo-paldea-evolved-219</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/kangaskhan-ex-flashfire-103</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/gyarados-gx-crimson-invasion-101</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/zekrom-ex-next-destinies-51</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/seaking-aquapolis-59</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/rosas-encouragement-perfect-order-123</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rampardos-platinum-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/shuppet-dragon-43</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/murkrow-skyridge-79</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3200,6 +3200,7 @@
   <url><loc>https://www.trainerdesk.net/card/iron-leaves-ex-temporal-forces-203</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/quagsire-heartgold-and-soulsilver-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mimikyu-sm-black-star-promos-sm99</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/vanilluxe-white-flare-113</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/steelix-paradox-rift-208</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-steelix-ex-steam-siege-109</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/poliwhirl-expedition-base-set-89</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3214,7 +3215,6 @@
   <url><loc>https://www.trainerdesk.net/card/exeggutor-firered-and-leafgreen-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cubone-mcdonalds-collection-2018-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/poke-ball-swsh-black-star-promos-swsh146</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/vanilluxe-white-flare-113</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/milotic-emerald-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/silvally-gx-cosmic-eclipse-262</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/snorlax-base-set-2-30</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3227,8 +3227,8 @@
   <url><loc>https://www.trainerdesk.net/card/hariyama-ex-deoxys-100</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/riolu-pop-series-6-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raichu-stormfront-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-diancie-ex-ascended-heroes-282</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/giovannis-pinsir-gym-challenge-24</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-diancie-ex-ascended-heroes-282</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/banette-gx-celestial-storm-157</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/leafeon-v-evolving-skies-166</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/desert-shaman-skyridge-123</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3271,6 +3271,7 @@
   <url><loc>https://www.trainerdesk.net/card/dawn-wings-necrozma-gx-ultra-prism-161</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hawlucha-ex-furious-fists-64</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mega-golurk-ex-delta-reign-137</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-chandelure-ex-pitch-black-115</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/aipom-paradox-rift-211</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sylveon-ex-30th-celebration-153</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/elekid-aquapolis-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3285,7 +3286,6 @@
   <url><loc>https://www.trainerdesk.net/card/lycanroc-gx-guardians-rising-156</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-tyranitar-ex-ancient-origins-43</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/electivire-fb-supreme-victors-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-chandelure-ex-pitch-black-115</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pidgey-pop-series-4-12</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mistys-determination-evolutions-108</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/sudowoodo-hs-unleashed-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3326,7 +3326,6 @@
   <url><loc>https://www.trainerdesk.net/card/hitmonchan-base-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-great-encounters-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lanas-aid-twilight-masquerade-219</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mew-ex-30th-celebration-158</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-jolteon-team-rocket-38</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/unown-v-silver-tempest-177</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dark-houndoom-team-rocket-returns-37</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3344,14 +3343,12 @@
   <url><loc>https://www.trainerdesk.net/card/dark-quilava-neo-destiny-39</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-platinum-3</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tandemaus-paldean-fates-209</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/pecharunt-ex-prismatic-evolutions-163</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/slowpoke-hs-undaunted-66</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/heracross-skyridge-64</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dialga-g-platinum-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/dugtrio-crystal-guardians-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/tinkatink-paldea-evolved-216</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/alolan-sandslash-sm-black-star-promos-sm18</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-golisopod-ex-delta-reign-135</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/palkia-ex-plasma-blast-66</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/meganium-mysterious-treasures-13</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/mistys-cloyster-gym-heroes-29</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3366,12 +3363,12 @@
   <url><loc>https://www.trainerdesk.net/card/m-latios-ex-roaring-skies-59</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/m-sceptile-ex-ancient-origins-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hisuian-growlithe-twilight-masquerade-181</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/pecharunt-ex-prismatic-evolutions-163</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/raichu-fossil-29</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/guzma-burning-shadows-143</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaziken-vmax-chilling-reign-200</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/gardevoir-next-destinies-57</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/necrozma-gx-burning-shadows-153</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/mega-gengar-ex-ascended-heroes-269</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/beautifly-ruby-and-sapphire-2</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/pachirisu-great-encounters-5</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/lt-surges-pikachu-gym-challenge-84</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3390,23 +3387,26 @@
   <url><loc>https://www.trainerdesk.net/card/ditto-fossil-18</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hitmonchan-base-set-2-8</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hitmonlee-hgss-black-star-promos-hgss25</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-golisopod-ex-delta-reign-135</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-vmax-evolving-skies-95</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blaines-charmander-gym-challenge-60</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/pidove-black-bolt-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/hydreigon-ex-surging-sparks-240</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/holon-transceiver-delta-species-98</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/smeargle-neo-discovery-30</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cleffa-neo-genesis-20</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/toxtricity-vmax-rebel-clash-196</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/keldeo-gx-unified-minds-240</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mega-gengar-ex-ascended-heroes-269</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/blastoise-plasma-blast-16</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/umbreon-dark-explorers-60</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/azelf-mysterious-treasures-4</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.trainerdesk.net/card/pidove-black-bolt-148</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/light-golduck-neo-destiny-47</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/beedrill-firered-and-leafgreen-1</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/erikas-victreebel-gym-heroes-26</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rare-candy-pop-series-5-7</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/morpeko-vmax-sword-and-shield-204</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.trainerdesk.net/card/mew-ex-30th-celebration-158</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/rotom-v-lost-origin-177</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/togekiss-hs-undaunted-9</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.trainerdesk.net/card/cyndaquil-neo-destiny-61</loc><changefreq>daily</changefreq><priority>0.5</priority></url>
