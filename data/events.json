@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-25",
+ "fetchedAt": "2026-12-26",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -49,15 +49,6 @@
    "spotlight": null
   },
   {
-   "id": "gbl-twilight-trails-ultra-league-master-league-mega-edition-2026-go-laic-cup",
-   "name": "Ultra League, Master League: Mega Edition, and 2026 GO LAIC Cup | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-18T21:00:00.000Z",
-   "end": "2026-11-25T21:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
    "id": "twilight-wishes-2026",
    "name": "Twilight Wishes",
    "type": "event",
@@ -98,15 +89,6 @@
    "bosses": [
     "Mega Metagross"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "raidhour20261125",
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-11-25T18:00:00.000",
-   "end": "2026-11-25T19:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
