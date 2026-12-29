@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-28",
+ "fetchedAt": "2026-12-29",
  "events": [
   {
    "id": "season-24-twilight-trails",
@@ -89,24 +89,6 @@
    "bosses": [
     "Mega Metagross"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "clefable-super-mega-raid-day-2026",
-   "name": "Clefable Super Mega Raid Day",
-   "type": "raid-day",
-   "start": "2026-11-28T14:00:00.000",
-   "end": "2026-11-28T17:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "super-mega-raid-day-november-2026",
-   "name": "Super Mega Raid Day",
-   "type": "raid-day",
-   "start": "2026-11-28T14:00:00.000",
-   "end": "2026-11-28T17:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
@@ -567,11 +549,7 @@
    "type": "raid-battles",
    "start": "2026-12-30T06:00:00.000",
    "end": "2027-01-05T22:00:00.000",
-   "bosses": [
-    "Tornadus (Therian)",
-    "Thundurus (Therian)",
-    "Landorus (Therian)"
-   ],
+   "bosses": [],
    "spotlight": null
   },
   {
@@ -829,11 +807,7 @@
    "type": "raid-battles",
    "start": "2027-01-20T06:00:00.000",
    "end": "2027-01-26T22:00:00.000",
-   "bosses": [
-    "Raikou",
-    "Entei",
-    "Suicune"
-   ],
+   "bosses": [],
    "spotlight": null
   },
   {
@@ -923,9 +897,7 @@
    "type": "raid-battles",
    "start": "2027-01-27T06:00:00.000",
    "end": "2027-02-02T22:00:00.000",
-   "bosses": [
-    "Reshiram"
-   ],
+   "bosses": [],
    "spotlight": null
   },
   {
