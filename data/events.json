@@ -1,15 +1,6 @@
 {
- "fetchedAt": "2026-12-31",
+ "fetchedAt": "2027-01-01",
  "events": [
-  {
-   "id": "season-24-twilight-trails",
-   "name": "Twilight Trails",
-   "type": "season",
-   "start": "2026-09-08T10:00:00.000",
-   "end": "2026-12-01T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
   {
    "id": "pokemon-x-adidas-2026",
    "name": "adidas × Pokémon Timed Research",
@@ -20,66 +11,12 @@
    "spotlight": null
   },
   {
-   "id": "go-pass-november-2026",
-   "name": "GO Pass: November",
-   "type": "go-pass",
-   "start": "2026-11-03T10:00:00.000",
-   "end": "2026-12-01T10:00:00.000",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-   "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-   "type": "raid-battles",
-   "start": "2026-11-16T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "bosses": [
-    "Tornadus (Incarnate)"
-   ],
-   "spotlight": null
-  },
-  {
    "id": "duolingo-timed-research-2026",
    "name": "Pokémon GO and Duolingo Timed Research",
    "type": "timed-research",
    "start": "2026-11-17T01:00:00.000Z",
    "end": "2026-12-31T23:59:00.000",
    "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "gbl-twilight-trails-master-league-mega-catch-cup-great-league-edition",
-   "name": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
-   "type": "go-battle-league",
-   "start": "2026-11-24T21:00:00.000Z",
-   "end": "2026-12-01T21:00:00.000Z",
-   "bosses": [],
-   "spotlight": null
-  },
-  {
-   "id": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-   "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-   "type": "raid-battles",
-   "start": "2026-11-25T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "bosses": [
-    "Deoxys (Normal)",
-    "Deoxys (Defense)",
-    "Deoxys (Attack)",
-    "Deoxys (Speed)"
-   ],
-   "spotlight": null
-  },
-  {
-   "id": "mega-metagross-in-mega-raids-november-2026",
-   "name": "Mega Metagross in Mega Raids",
-   "type": "raid-battles",
-   "start": "2026-11-25T06:00:00.000",
-   "end": "2026-12-01T22:00:00.000",
-   "bosses": [
-    "Mega Metagross"
-   ],
    "spotlight": null
   },
   {
