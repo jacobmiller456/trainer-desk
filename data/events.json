@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01",
+ "fetchedAt": "2027-01-02",
  "events": [
   {
    "id": "pokemon-x-adidas-2026",
@@ -86,15 +86,6 @@
    "bosses": [
     "Dialga"
    ],
-   "spotlight": null
-  },
-  {
-   "id": "raidhour20261202",
-   "name": "Regidrago Raid Hour",
-   "type": "raid-hour",
-   "start": "2026-12-02T18:00:00.000",
-   "end": "2026-12-02T19:00:00.000",
-   "bosses": [],
    "spotlight": null
   },
   {
